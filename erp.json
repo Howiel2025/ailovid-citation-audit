@@ -1,0 +1,713 @@
+{
+  "label": "ERP purchasing",
+  "date": "2026-12-18",
+  "market": "China · Chinese",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "owned": [
+    "ailovid.net",
+    "ailovid.com",
+    "lovidai.app"
+  ],
+  "rows": [
+    {
+      "topic": 1,
+      "run": 1,
+      "retrieved": [
+        "community.sap.com",
+        "developer.cloud.tencent.com",
+        "dlys.jt.jiangxi.gov.cn",
+        "hardware.clicksun.cn",
+        "help.jijiaerp.com",
+        "help.jijiaerp.com",
+        "help.jijiaerp.com",
+        "help.jijiaerp.com",
+        "huiengine.com",
+        "imcoders.cn",
+        "learn.microsoft.com",
+        "learn.microsoft.com",
+        "norgo.com.cn",
+        "phipsoft.com",
+        "www.bidcenter.com.cn",
+        "www.daeryun.cn",
+        "www.entererp.com",
+        "www.entererp.com",
+        "www.entererp.com",
+        "www.entererp.com",
+        "www.jiandaoyun.com",
+        "www.xinjianerp.com",
+        "www.yun88.com"
+      ],
+      "cited": [
+        "norgo.com.cn",
+        "www.entererp.com",
+        "www.xinjianerp.com"
+      ]
+    },
+    {
+      "topic": 2,
+      "run": 1,
+      "retrieved": [
+        "hc.finecloud.com",
+        "www.chanjet.com",
+        "www.ecount.cn",
+        "www.ecount.cn",
+        "www.iyunbiao.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.orange-office.cn",
+        "www.shanghai.gov.cn",
+        "www.yijunzhao.cn"
+      ],
+      "cited": [
+        "www.ecount.cn",
+        "www.jiandaoyun.com",
+        "www.shanghai.gov.cn"
+      ]
+    },
+    {
+      "topic": 3,
+      "run": 1,
+      "retrieved": [
+        "itsr.envisioncn.com",
+        "kh.saimei.net.cn",
+        "resources.sw.siemens.com",
+        "sis-global.com",
+        "www.cloudtechtime.com",
+        "www.digiwin.com",
+        "www.hicap.cn",
+        "www.ibm.com",
+        "www.jackyun.com",
+        "www.sd-jkdq.com",
+        "www.seeyon.com",
+        "www.skwnet.cn",
+        "www.youhualin.com"
+      ],
+      "cited": [
+        "kh.saimei.net.cn",
+        "sis-global.com",
+        "www.digiwin.com",
+        "www.hicap.cn",
+        "www.ibm.com"
+      ]
+    },
+    {
+      "topic": 4,
+      "run": 1,
+      "retrieved": [
+        "imachina.org.cn",
+        "m.bjnews.com.cn",
+        "www.ahyonyou.com",
+        "www.ecount.cn",
+        "www.ecount.cn",
+        "www.finereport.com",
+        "www.ithome.com",
+        "www.jdy.com",
+        "www.jingchengyun.cn",
+        "www.norming.com.cn",
+        "www.xencio.com",
+        "www.zoho.com.cn",
+        "www.zoho.com.cn"
+      ],
+      "cited": [
+        "imachina.org.cn",
+        "www.ahyonyou.com",
+        "www.finereport.com",
+        "www.zoho.com.cn"
+      ]
+    },
+    {
+      "topic": 5,
+      "run": 1,
+      "retrieved": [
+        "st.chanjet.com",
+        "st.chanjet.com",
+        "www.ittx.com.cn",
+        "www.ittx.com.cn",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.multiable.com.cn",
+        "www.zbintel.com"
+      ],
+      "cited": [
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com"
+      ]
+    },
+    {
+      "topic": 6,
+      "run": 1,
+      "retrieved": [
+        "erp.zbintel.com",
+        "mobile.zbintel.com",
+        "www.cztsoft.com",
+        "www.entererp.com",
+        "www.fdmasia.com",
+        "www.himool.com",
+        "www.kingview.com",
+        "www.longjoe.com",
+        "www.qad.com.cn",
+        "www.scyicheng.net",
+        "www.sdewood.com",
+        "www.ymsuntom.com",
+        "www.ytmis.com"
+      ],
+      "cited": [
+        "www.cztsoft.com",
+        "www.entererp.com",
+        "www.himool.com",
+        "www.longjoe.com",
+        "www.qad.com.cn"
+      ]
+    },
+    {
+      "topic": 7,
+      "run": 1,
+      "retrieved": [
+        "cloudzy.com",
+        "www.ithome.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com"
+      ],
+      "cited": [
+        "www.ithome.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com"
+      ]
+    },
+    {
+      "topic": 8,
+      "run": 1,
+      "retrieved": [
+        "876jo.com",
+        "developer.cloud.tencent.com",
+        "finance.sina.com.cn",
+        "hyc.chanjet.com",
+        "ir.cqcet.edu.cn",
+        "pdf.dfcfw.com",
+        "www.cernet.edu.cn",
+        "www.cernet.edu.cn",
+        "www.chinaacc.com",
+        "www.fanpusoft.com",
+        "www.ithome.com",
+        "www.ithome.com",
+        "www.jingshi199.com"
+      ],
+      "cited": [
+        "ir.cqcet.edu.cn",
+        "pdf.dfcfw.com",
+        "www.cernet.edu.cn"
+      ]
+    },
+    {
+      "topic": 9,
+      "run": 1,
+      "retrieved": [
+        "appmarket.kingdee.com",
+        "appmarket.kingdee.com",
+        "m.kingdee.com",
+        "marketplace.huaweicloud.com",
+        "st.chanjet.com",
+        "st.chanjet.com",
+        "st.chanjet.com",
+        "www.95579.com",
+        "www.chanjet.com",
+        "www.kingdee.com",
+        "www.nt-kingdee.com"
+      ],
+      "cited": [
+        "m.kingdee.com",
+        "st.chanjet.com",
+        "st.chanjet.com",
+        "www.chanjet.com",
+        "www.nt-kingdee.com"
+      ]
+    },
+    {
+      "topic": 10,
+      "run": 1,
+      "retrieved": [
+        "gitee.com",
+        "gitee.com",
+        "guiyang.cmydc.cn",
+        "hiflow.tencent.com",
+        "support.huaweicloud.com",
+        "www.alibabacloud.com",
+        "www.aliyun.com",
+        "www.ctyun.cn",
+        "www.jyshare.com",
+        "www.jyshare.com",
+        "www.mongodb.com",
+        "www.yun88.com",
+        "www.zfusoft.com"
+      ],
+      "cited": [
+        "gitee.com",
+        "support.huaweicloud.com",
+        "www.alibabacloud.com",
+        "www.mongodb.com",
+        "www.yun88.com"
+      ]
+    },
+    {
+      "topic": 1,
+      "run": 2,
+      "retrieved": [
+        "cqjet.com",
+        "www.cqjet.com",
+        "www.epoerp.cn",
+        "www.epoerp.cn",
+        "www.epoerp.cn",
+        "www.hefeiyu.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.kemold.com",
+        "www.loong-in.cn"
+      ],
+      "cited": [
+        "cqjet.com",
+        "www.cqjet.com",
+        "www.jiandaoyun.com",
+        "www.loong-in.cn"
+      ]
+    },
+    {
+      "topic": 2,
+      "run": 2,
+      "retrieved": [
+        "hyc.chanjet.com",
+        "www.digiwin.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jingshi199.com",
+        "www.scyicheng.net",
+        "www.shgjp.com",
+        "www.yitesoft.com"
+      ],
+      "cited": [
+        "www.digiwin.com",
+        "www.jiandaoyun.com",
+        "www.yitesoft.com"
+      ]
+    },
+    {
+      "topic": 3,
+      "run": 2,
+      "retrieved": [
+        "info.zbintel.com",
+        "itsr.envisioncn.com",
+        "kh.saimei.net.cn",
+        "sis-global.com",
+        "www.cloudtechtime.com",
+        "www.hicap.cn",
+        "www.ibm.com",
+        "www.jackyun.com",
+        "www.meifun.com",
+        "www.sd-jkdq.com",
+        "www.seeyon.com",
+        "www.skwnet.cn",
+        "www.youhualin.com"
+      ],
+      "cited": [
+        "kh.saimei.net.cn",
+        "sis-global.com",
+        "www.cloudtechtime.com",
+        "www.hicap.cn",
+        "www.ibm.com"
+      ]
+    },
+    {
+      "topic": 4,
+      "run": 2,
+      "retrieved": [
+        "ask.cntaxes.cn",
+        "www.ahyonyou.com",
+        "www.dongao.com",
+        "www.dongao.com",
+        "www.hxacc.com",
+        "www.jdy.com",
+        "www.jdy.com",
+        "www.kingdee.com",
+        "www.seridoat.com",
+        "www.tup.tsinghua.edu.cn",
+        "www.zhangxincloud.com",
+        "www.zhizhizhi.com",
+        "www.zoho.com.cn"
+      ],
+      "cited": [
+        "ask.cntaxes.cn",
+        "www.ahyonyou.com",
+        "www.tup.tsinghua.edu.cn",
+        "www.zoho.com.cn"
+      ]
+    },
+    {
+      "topic": 5,
+      "run": 2,
+      "retrieved": [
+        "inossem.com.cn",
+        "marketplace.huaweicloud.com",
+        "marketplace.huaweicloud.com",
+        "marketplace.huaweicloud.com",
+        "marketplace.huaweicloud.com",
+        "marketplace.huaweicloud.com",
+        "store.west-hn.com",
+        "www.frontlink.com.cn",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.kgyrfid.com",
+        "www.lyhuadu.com",
+        "www.seeedstudio.com.cn"
+      ],
+      "cited": [
+        "inossem.com.cn",
+        "www.jiandaoyun.com"
+      ]
+    },
+    {
+      "topic": 6,
+      "run": 2,
+      "retrieved": [
+        "erp.zbintel.com",
+        "mobile.zbintel.com",
+        "www.cztsoft.com",
+        "www.entererp.com",
+        "www.himool.com",
+        "www.kingview.com",
+        "www.longjoe.com",
+        "www.scyicheng.net",
+        "www.sdewood.com",
+        "www.wood1000.com",
+        "www.ymsuntom.com",
+        "www.ytmis.com"
+      ],
+      "cited": [
+        "mobile.zbintel.com",
+        "www.cztsoft.com",
+        "www.entererp.com",
+        "www.longjoe.com"
+      ]
+    },
+    {
+      "topic": 7,
+      "run": 2,
+      "retrieved": [
+        "cloudzy.com",
+        "www.ithome.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.scyicheng.net",
+        "www.zoho.com.cn",
+        "www.zoho.com.cn"
+      ],
+      "cited": [
+        "www.jiandaoyun.com"
+      ]
+    },
+    {
+      "topic": 8,
+      "run": 2,
+      "retrieved": [
+        "developer.cloud.tencent.com",
+        "netray.co",
+        "www.commpro-cloud.com",
+        "www.hupun.com",
+        "www.ithome.com",
+        "www.ithome.com",
+        "www.ithome.com",
+        "www.jingshi199.com",
+        "www.pushsoft.cn",
+        "www.sangely.com",
+        "www.shgjp.com",
+        "www.zoho.com.cn"
+      ],
+      "cited": []
+    },
+    {
+      "topic": 9,
+      "run": 2,
+      "retrieved": [
+        "developer.alibaba.com",
+        "doc.alidayu.com",
+        "fuwu.jinritemai.com",
+        "fuwu.jinritemai.com",
+        "moqingtk.com",
+        "www.ddooo.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com"
+      ],
+      "cited": [
+        "moqingtk.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com"
+      ]
+    },
+    {
+      "topic": 10,
+      "run": 2,
+      "retrieved": [
+        "book.hjyweb.cn",
+        "jaq-doc.alibaba.com",
+        "jaq-doc.alibaba.com",
+        "jxjycwweb.dongao.cn",
+        "m.mof.gov.cn",
+        "www.findersoft.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.zhuatech.cn"
+      ],
+      "cited": [
+        "www.jiandaoyun.com",
+        "www.zhuatech.cn"
+      ]
+    },
+    {
+      "topic": 1,
+      "run": 3,
+      "retrieved": [],
+      "cited": []
+    },
+    {
+      "topic": 2,
+      "run": 3,
+      "retrieved": [
+        "hyc.chanjet.com",
+        "www.digiwin.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jingshi199.com",
+        "www.scyicheng.net",
+        "www.shgjp.com",
+        "www.yitesoft.com"
+      ],
+      "cited": [
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.yitesoft.com"
+      ]
+    },
+    {
+      "topic": 3,
+      "run": 3,
+      "retrieved": [
+        "itsr.envisioncn.com",
+        "kh.saimei.net.cn",
+        "resources.sw.siemens.com",
+        "sis-global.com",
+        "www.cloudtechtime.com",
+        "www.hicap.cn",
+        "www.ibm.com",
+        "www.jackyun.com",
+        "www.meifun.com",
+        "www.sd-jkdq.com",
+        "www.seeyon.com",
+        "www.skwnet.cn",
+        "www.youhualin.com"
+      ],
+      "cited": [
+        "kh.saimei.net.cn",
+        "sis-global.com",
+        "www.hicap.cn",
+        "www.ibm.com",
+        "www.youhualin.com"
+      ]
+    },
+    {
+      "topic": 4,
+      "run": 3,
+      "retrieved": [
+        "enicnv.oss-cn-beijing.aliyuncs.com",
+        "mobilestalk.net",
+        "ojs.s-p.sg",
+        "www.ithome.com",
+        "www.ithome.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.pcd.com.cn",
+        "www.sap.cn",
+        "www.sap.cn",
+        "www.zdsztech.com",
+        "www.zdsztech.com"
+      ],
+      "cited": [
+        "enicnv.oss-cn-beijing.aliyuncs.com",
+        "ojs.s-p.sg",
+        "www.ithome.com"
+      ]
+    },
+    {
+      "topic": 5,
+      "run": 3,
+      "retrieved": [
+        "assets.pgyer.com",
+        "bbs.deepin.org.cn",
+        "blog.mingdao.com",
+        "cloud.tencent.cn",
+        "cloud.tencent.com",
+        "docs.c.xcaas.com",
+        "help.aliyun.com",
+        "help.mingdao.com",
+        "intl.cloud.tencent.com",
+        "main.qcloudimg.com",
+        "www.jiandaoyun.com",
+        "www.pgyer.com",
+        "www.yameilife.com"
+      ],
+      "cited": [
+        "help.aliyun.com",
+        "main.qcloudimg.com",
+        "www.jiandaoyun.com"
+      ]
+    },
+    {
+      "topic": 6,
+      "run": 3,
+      "retrieved": [
+        "erp.zbintel.com",
+        "mobile.zbintel.com",
+        "www.cztsoft.com",
+        "www.entererp.com",
+        "www.fdmasia.com",
+        "www.himool.com",
+        "www.kingview.com",
+        "www.longjoe.com",
+        "www.scyicheng.net",
+        "www.wood1000.com",
+        "www.ymsuntom.com",
+        "www.ytmis.com"
+      ],
+      "cited": [
+        "mobile.zbintel.com",
+        "www.cztsoft.com",
+        "www.entererp.com",
+        "www.longjoe.com"
+      ]
+    },
+    {
+      "topic": 7,
+      "run": 3,
+      "retrieved": [
+        "www.digiwin.com",
+        "www.ithome.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com",
+        "www.jiandaoyun.com"
+      ],
+      "cited": [
+        "www.ithome.com",
+        "www.jiandaoyun.com"
+      ]
+    },
+    {
+      "topic": 8,
+      "run": 3,
+      "retrieved": [
+        "developer.cloud.tencent.com",
+        "finance.sina.com.cn",
+        "www.cernet.edu.cn",
+        "www.digiwin.com",
+        "www.hupun.com",
+        "www.ithome.com",
+        "www.ithome.com",
+        "www.ithome.com",
+        "www.jiandaoyun.com",
+        "www.jingshi199.com",
+        "www.king-jef.com",
+        "www.shgjp.com"
+      ],
+      "cited": [
+        "www.hupun.com",
+        "www.ithome.com"
+      ]
+    },
+    {
+      "topic": 9,
+      "run": 3,
+      "retrieved": [
+        "appmarket.kingdee.com",
+        "m.kingdee.com",
+        "marketplace.huaweicloud.com",
+        "st.chanjet.com",
+        "st.chanjet.com",
+        "st.chanjet.com",
+        "www.95579.com",
+        "www.chanjet.com",
+        "www.cjsc.com.cn",
+        "www.kingdee.com",
+        "www.nt-kingdee.com"
+      ],
+      "cited": [
+        "m.kingdee.com",
+        "st.chanjet.com",
+        "st.chanjet.com",
+        "www.chanjet.com"
+      ]
+    },
+    {
+      "topic": 10,
+      "run": 3,
+      "retrieved": [
+        "aecos.glodon.com",
+        "cloud.tencent.cn",
+        "cloud.tencent.com.cn",
+        "doc.myapps.cn",
+        "tersus.cn",
+        "www.bcbpm.com",
+        "www.f2bpm.com",
+        "www.pansoft.com",
+        "www.primeton.com",
+        "www.shangweike.cn",
+        "www.sjjad.cn",
+        "www.zfusoft.com"
+      ],
+      "cited": [
+        "www.bcbpm.com",
+        "www.f2bpm.com",
+        "www.shangweike.cn"
+      ]
+    }
+  ]
+}

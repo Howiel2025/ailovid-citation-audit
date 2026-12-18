@@ -1,0 +1,279 @@
+{
+  "label": "Visibility audits",
+  "date": "2026-12-12",
+  "market": "US · English",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "owned": [
+    "ailovid.net",
+    "ailovid.com",
+    "lovidai.app"
+  ],
+  "rows": [
+    {
+      "topic": 1,
+      "run": 1,
+      "retrieved": [
+        "aibrandscan.com",
+        "duvscore.com",
+        "salienz.co",
+        "shelfhelpai.com",
+        "so-ma.studio",
+        "theaimkt.com",
+        "theaimkt.com",
+        "www.answermentions.com",
+        "www.brightsignalai.com",
+        "www.entityrise.ai",
+        "www.kernmedia.com",
+        "www.orbit-labs.net"
+      ],
+      "cited": [
+        "aibrandscan.com",
+        "so-ma.studio",
+        "theaimkt.com",
+        "www.answermentions.com",
+        "www.brightsignalai.com",
+        "www.entityrise.ai",
+        "www.kernmedia.com"
+      ]
+    },
+    {
+      "topic": 2,
+      "run": 1,
+      "retrieved": [
+        "aivisibilitydesk.com",
+        "blog.hubspot.com",
+        "charles-brian.com",
+        "chiefbrandreview.com",
+        "docs.semly.ai",
+        "noord.dev",
+        "productionsoup.io",
+        "recoproof.com",
+        "www.beaconsignals.ai",
+        "www.brandlyticsai.com",
+        "www.neuracite.com",
+        "www.odyssiant.ai"
+      ],
+      "cited": [
+        "chiefbrandreview.com",
+        "recoproof.com",
+        "www.odyssiant.ai"
+      ]
+    },
+    {
+      "topic": 3,
+      "run": 1,
+      "retrieved": [
+        "aeo.myfast.ai",
+        "aroindex.com",
+        "beaioptimized.com",
+        "llmrecommendations.com",
+        "marketdisruptorsagency.com",
+        "qasautomated.com",
+        "www.aiverdict.io",
+        "www.clariola.com",
+        "www.fiverr.com",
+        "www.monitormygeo.com",
+        "www.nowseenai.com",
+        "www.zerodegreemedia.com"
+      ],
+      "cited": [
+        "aroindex.com",
+        "www.aiverdict.io",
+        "www.clariola.com",
+        "www.fiverr.com",
+        "www.monitormygeo.com",
+        "www.nowseenai.com"
+      ]
+    },
+    {
+      "topic": 4,
+      "run": 1,
+      "retrieved": [
+        "absolute.digital",
+        "aiseen.io",
+        "aivisibility.gen3marketing.com",
+        "amplitude.com",
+        "blog.hubspot.com",
+        "blog.hubspot.com",
+        "botfusions.com",
+        "gumshoe.ai",
+        "gumshoe.ai",
+        "promapranker.com",
+        "www.aiboardmeeting.com",
+        "www.alya.ai",
+        "www.braign.io",
+        "www.cheers.tech",
+        "www.getdigitize.com",
+        "www.kernmedia.com",
+        "www.logotouse.com",
+        "www.loudface.co",
+        "www.meikai.ai",
+        "www.newsprint.com",
+        "www.semrush.com",
+        "www.semrush.com",
+        "www.semrush.com",
+        "www.semrush.com"
+      ],
+      "cited": [
+        "gumshoe.ai",
+        "www.newsprint.com",
+        "www.semrush.com"
+      ]
+    },
+    {
+      "topic": 5,
+      "run": 1,
+      "retrieved": [
+        "answerova.com",
+        "checkedandset.net",
+        "checkedandset.net",
+        "citant.ai",
+        "citant.ai",
+        "cockpitindex.com",
+        "cockpitindex.com",
+        "flightshield.aero",
+        "geohats.com",
+        "getfourstripe.com",
+        "pilotcertify.com",
+        "www.readysettakeoff.com"
+      ],
+      "cited": [
+        "citant.ai",
+        "citant.ai",
+        "geohats.com"
+      ]
+    },
+    {
+      "topic": 1,
+      "run": 2,
+      "retrieved": [
+        "aibrandscan.com",
+        "duvscore.com",
+        "salienz.co",
+        "shelfhelpai.com",
+        "theaimkt.com",
+        "theaimkt.com",
+        "valoh.io",
+        "www.answermentions.com",
+        "www.brightsignalai.com",
+        "www.entityrise.ai",
+        "www.kernmedia.com",
+        "www.orbit-labs.net"
+      ],
+      "cited": [
+        "aibrandscan.com",
+        "theaimkt.com",
+        "www.answermentions.com",
+        "www.brightsignalai.com",
+        "www.entityrise.ai",
+        "www.kernmedia.com"
+      ]
+    },
+    {
+      "topic": 2,
+      "run": 2,
+      "retrieved": [
+        "aivisibilitydesk.com",
+        "audra.greta.sh",
+        "audra.richexplorer.com",
+        "avestudio.pro",
+        "citedmetrics.com",
+        "rodrigobeckmann.com",
+        "technocratsdigimate.com",
+        "vibra-media.com",
+        "www.brandlyticsai.com",
+        "www.neuracite.com",
+        "www.soar.sh",
+        "zivrank.com"
+      ],
+      "cited": [
+        "citedmetrics.com",
+        "www.soar.sh",
+        "zivrank.com"
+      ]
+    },
+    {
+      "topic": 3,
+      "run": 2,
+      "retrieved": [
+        "aroindex.com",
+        "beaioptimized.com",
+        "beeseenbyai.com",
+        "frislerdigital.com",
+        "local.valleyfill.com",
+        "marketdisruptorsagency.com",
+        "qasautomated.com",
+        "spearworksai.com",
+        "www.aiverdict.io",
+        "www.clariola.com",
+        "www.nowseenai.com",
+        "www.picshaw.com"
+      ],
+      "cited": [
+        "aroindex.com",
+        "beeseenbyai.com",
+        "frislerdigital.com",
+        "www.aiverdict.io",
+        "www.clariola.com"
+      ]
+    },
+    {
+      "topic": 4,
+      "run": 2,
+      "retrieved": [
+        "aiboardmeeting.com",
+        "aiseen.io",
+        "aivisibility.gen3marketing.com",
+        "amplitude.com",
+        "gumshoe.ai",
+        "machinerelations.ai",
+        "promapranker.com",
+        "rankscope.ai",
+        "visiblapp.com",
+        "www.aiboardmeeting.com",
+        "www.airesearchguide.info",
+        "www.alya.ai",
+        "www.braign.io",
+        "www.emarketer.com",
+        "www.logotouse.com",
+        "www.loudface.co",
+        "www.meikai.ai",
+        "www.newsprint.com",
+        "www.semrush.com",
+        "www.semrush.com",
+        "www.semrush.com",
+        "www.semrush.com"
+      ],
+      "cited": [
+        "www.aiboardmeeting.com",
+        "www.newsprint.com"
+      ]
+    },
+    {
+      "topic": 5,
+      "run": 2,
+      "retrieved": [
+        "a2oak.com",
+        "blueglassinsights.com",
+        "expert.upwave.com",
+        "logitmedia.com",
+        "propellant.media",
+        "www.bowmanvisionmedia.com",
+        "www.daleypws.com",
+        "www.go-geotargeting.com",
+        "www.groundtruth.com",
+        "www.groundtruth.com",
+        "www.iacircle.com",
+        "www.positionone.ai",
+        "www.tacretailer.com",
+        "www.tvtechnology.com",
+        "www.visualmotivations.com"
+      ],
+      "cited": [
+        "www.bowmanvisionmedia.com",
+        "www.tacretailer.com",
+        "www.tvtechnology.com"
+      ]
+    }
+  ]
+}
